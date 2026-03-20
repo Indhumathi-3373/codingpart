@@ -1,4 +1,4 @@
-package string;
+
 import java.util.*;
 public class alpha_num_str_separation {
 public static void main(String args[]){
@@ -19,3 +19,16 @@ public static void main(String args[]){
     scan.close();
 }    
 }
+
+// import java.io.*;
+// import java.util.*;
+// public class Solution {
+//     public static void main(String[] args) {
+//        Scanner sc=new Scanner(System.in);
+//         String s=sc.nextLine();
+//         String[] str=s.split(" ");
+//         for(int i=str.length-1;i>=0;i--){
+//             System.out.print(str[i]+" ");
+//         }
+//     }
+// }

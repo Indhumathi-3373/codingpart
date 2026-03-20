@@ -1,4 +1,4 @@
-package string;
+
 import java.util.*;
 public class count_vowels_consonents {
    public static void main(String args[]){

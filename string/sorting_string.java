@@ -1,4 +1,4 @@
-package string;
+
 import java.util.*;
 public class sorting_string {
     public static void main(String args[]){

@@ -1,4 +1,4 @@
-package string;
+
 import java.util.*;
 public class reverse_string_recursion {
     static char reverse(char[] arr){

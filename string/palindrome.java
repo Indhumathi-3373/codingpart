@@ -1,4 +1,4 @@
-package string;
+
 //using reverse function 
 
  import java.util.*;
