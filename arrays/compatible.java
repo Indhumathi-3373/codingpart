@@ -1,3 +1,5 @@
+//compatible means first array element must be smaller than the second array
+
 package arrays;
 import java.util.*;
 
