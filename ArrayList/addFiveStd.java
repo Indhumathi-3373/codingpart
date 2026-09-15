@@ -146,5 +146,10 @@ public static String Student(){
         // System.out.println(maxNum());
         // System.out.println(minNum());
         //System.out.println(Student());
+        //System.out.println(removeElement());
+        //System.out.println(removeDuplicates());
+        //System.out.println(findCommonElements());
+        //System.out.println(createLinkedList());
+        //System.out.println(reverseLinkedList());
     }
 }
