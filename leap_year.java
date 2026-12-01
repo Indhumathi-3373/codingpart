@@ -1,4 +1,5 @@
 
+import java.security.KeyStore.Entry;
 import java.util.*;
 public class leap_year{
     public static void main(String args[]){
@@ -156,6 +157,43 @@ public class leap_year{
         //     if(curr<0) curr=0;
         // }
         // System.out.println(max);
+         
+        //System.out.println("longest palindrome");
+        // String s="mom madam a@a wow elephant 1221221";
+        //  String p="";
+        
+        // String arr[]=s.split(" ");
+        // int index=-1;
+        // int maxLength=0;
+        // for(int i=0;i<arr.length;i++){
+          
+        //    for(int j=arr[i].length()-1;j>=0;j--){
+        //     p+=arr[i].charAt(j);
+        //    }
+        //   if(p.equals(arr[i])){
+        //     if(p.length()>maxLength){
+        //         maxLength=p.length();
+        //         index=i;
+        //     }
+        //   }
+        // p="";
+        // }
+        // System.out.println(arr[index]);
+
+        //System.out.println("frequency counting ");
+        //  int arr[]={1,1,2,3,4,4};
+        //  int x=4;
+        //   HashMap<Integer, Integer> map = new HashMap<>();
+
+        //  for (int i : arr) {
+        //      map.put(i, map.getOrDefault(i, 0) + 1);
+        //  }
+        //  for(Map.Entry<Integer,Integer> e:map.entrySet()){
+        //     System.out.println(e.getKey()+"->"+e.getValue());
+
+        //  }
+        // System.out.println(map.getOrDefault(x, 0));
+
 
     }
 }
